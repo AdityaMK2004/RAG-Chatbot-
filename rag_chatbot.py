@@ -9,8 +9,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import RunnablePassthrough
 
 
-OPENAI_API_KEY = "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"
-
+OPENAI_API_KEY = ""
 
 st.header("my first chatbot ")
 
